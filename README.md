@@ -34,13 +34,13 @@ Looking forward to game friends🤗 PlayStation ID: FFengJay; Nintendo Switch: S
 <!--START_SECTION:waka-->
 
 ```txt
-From: 19 December 2026 - To: 26 December 2026
+From: 20 December 2026 - To: 27 December 2026
 
-Other        10 hrs 55 mins        ████████▓░░░░░░░░░░░░░░░░   34.92 %
-Markdown     8 hrs 6 mins          ██████▒░░░░░░░░░░░░░░░░░░   25.92 %
-Bash         3 hrs 5 mins          ██▒░░░░░░░░░░░░░░░░░░░░░░   09.88 %
-Python       2 hrs 52 mins         ██▒░░░░░░░░░░░░░░░░░░░░░░   09.21 %
-Text         1 hr 54 mins          █▓░░░░░░░░░░░░░░░░░░░░░░░   06.08 %
+Other        9 hrs 14 mins         ████████░░░░░░░░░░░░░░░░░   32.07 %
+Markdown     8 hrs 6 mins          ███████░░░░░░░░░░░░░░░░░░   28.14 %
+Python       2 hrs 55 mins         ██▓░░░░░░░░░░░░░░░░░░░░░░   10.17 %
+Bash         2 hrs 29 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   08.66 %
+Rust         2 hrs 10 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   07.54 %
 ```
 
 <!--END_SECTION:waka-->
